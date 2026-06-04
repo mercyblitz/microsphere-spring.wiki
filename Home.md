@@ -4,7 +4,7 @@ Welcome to the **Microsphere Spring** wiki! This documentation is auto-generated
 
 ## Project Information
 
-- **Current Version:** `0.2.21-SNAPSHOT`
+- **Current Version:** `0.2.22-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-spring](https://github.com/microsphere-projects/microsphere-spring)
@@ -388,6 +388,7 @@ Welcome to the **Microsphere Spring** wiki! This documentation is auto-generated
 **`io.microsphere.spring.web.metadata`**
 
 - 📦 [AbstractWebEndpointMappingFactory](io-microsphere-spring-web-metadata-AbstractWebEndpointMappingFactory) - Class - Since 1.0.0
+- 📦 [CompositeWebEndpointMappingRegistry](io-microsphere-spring-web-metadata-CompositeWebEndpointMappingRegistry) - Class - Since 1.0.0
 - 📦 [FilterRegistrationWebEndpointMappingFactory](io-microsphere-spring-web-metadata-FilterRegistrationWebEndpointMappingFactory) - Class - Since 1.0.0
 - 📦 [FilteringWebEndpointMappingRegistry](io-microsphere-spring-web-metadata-FilteringWebEndpointMappingRegistry) - Class - Since 1.0.0
 - 📦 [HandlerMetadata](io-microsphere-spring-web-metadata-HandlerMetadata) - Class - Since 1.0.0
