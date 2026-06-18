@@ -11,7 +11,7 @@ The `ImportBeanDefinitionRegistrar Registrar class` for `EnableConfigurationBean
 ### Declaration
 
 ```java
-class ConfigurationBeanBindingsRegister extends AnnotatedBeanCapableImportCandidate<EnableConfigurationBeanBindings>
+class ConfigurationBeanBindingsRegister extends AnnotatedBeanCapableImportBeanDefinitionRegistrar<EnableConfigurationBeanBindings>
 ```
 
 **Author:** Mercy

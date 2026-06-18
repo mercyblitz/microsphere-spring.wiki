@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-class WebMvcExtensionBeanDefinitionRegistrar extends AnnotatedBeanCapableImportCandidate<EnableWebMvcExtension>
+class WebMvcExtensionBeanDefinitionRegistrar extends AnnotatedBeanCapableImportBeanDefinitionRegistrar<EnableWebMvcExtension>
 ```
 
 **Author:** Mercy

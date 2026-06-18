@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-class EnableSpringConverterAdapterRegistrar extends AnnotatedBeanCapableImportCandidate<EnableSpringConverterAdapter>
+class EnableSpringConverterAdapterRegistrar extends AnnotatedBeanCapableImportSelector<EnableSpringConverterAdapter>
 ```
 
 **Author:** Mercy

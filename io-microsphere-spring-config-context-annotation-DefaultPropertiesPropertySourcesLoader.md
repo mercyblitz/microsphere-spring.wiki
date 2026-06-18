@@ -11,7 +11,7 @@ The loader of `PropertySource` for `DefaultPropertiesPropertySources`
 ### Declaration
 
 ```java
-class DefaultPropertiesPropertySourcesLoader extends AnnotatedBeanCapableImportCandidate<DefaultPropertiesPropertySources>
+class DefaultPropertiesPropertySourcesLoader extends AnnotatedBeanCapableImportSelector<DefaultPropertiesPropertySources>
 ```
 
 **Author:** Mercy

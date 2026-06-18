@@ -22,7 +22,7 @@ It supports configuration options such as prefix resolution, bean naming strateg
 ### Declaration
 
 ```java
-class ConfigurationBeanBindingRegistrar extends AnnotatedBeanCapableImportCandidate<EnableConfigurationBeanBinding>
+class ConfigurationBeanBindingRegistrar extends AnnotatedBeanCapableImportBeanDefinitionRegistrar<EnableConfigurationBeanBinding>
 ```
 
 **Author:** Mercy

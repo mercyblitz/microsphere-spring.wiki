@@ -12,7 +12,7 @@ register `BeanDefinition BeanDefinitions`.
 ### Declaration
 
 ```java
-class P6DataSourceBeanDefinitionRegistrar extends AnnotatedBeanCapableImportCandidate<EnableP6DataSource>
+class P6DataSourceBeanDefinitionRegistrar extends AnnotatedBeanCapableImportBeanDefinitionRegistrar<EnableP6DataSource>
 ```
 
 **Author:** Mercy

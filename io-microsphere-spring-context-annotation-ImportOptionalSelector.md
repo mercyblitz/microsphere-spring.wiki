@@ -11,7 +11,7 @@ The `ImportSelector` implementation for `ImportOptional @ImportOptional`.
 ### Declaration
 
 ```java
-class ImportOptionalSelector extends AnnotatedBeanCapableImportCandidate<ImportOptional>
+class ImportOptionalSelector extends AnnotatedBeanCapableImportSelector<ImportOptional>
 ```
 
 **Author:** Mercy
