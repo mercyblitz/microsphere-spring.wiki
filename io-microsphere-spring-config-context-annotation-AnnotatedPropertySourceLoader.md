@@ -6,7 +6,7 @@
 
 ## Overview
 
-Abstract base class for `ImportSelector` implementations that load a `PropertySource`
+Abstract base class implementations that load a `PropertySource`
 when a `Configuration` class is annotated with a specific annotation.
 
 
@@ -32,7 +32,7 @@ public abstract class AnnotatedPropertySourceLoader<A extends Annotation> extend
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -96,7 +96,6 @@ import io.microsphere.spring.config.context.annotation.AnnotatedPropertySourceLo
 
 - `ResourcePropertySourceLoader`
 - `PropertySourceExtensionLoader`
-- `ImportSelector`
 
 ---
 

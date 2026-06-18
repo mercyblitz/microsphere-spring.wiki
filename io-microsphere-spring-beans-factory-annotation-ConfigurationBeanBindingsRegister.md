@@ -11,7 +11,7 @@ The `ImportBeanDefinitionRegistrar Registrar class` for `EnableConfigurationBean
 ### Declaration
 
 ```java
-public class ConfigurationBeanBindingsRegister implements ImportBeanDefinitionRegistrar, EnvironmentAware
+class ConfigurationBeanBindingsRegister extends AnnotatedBeanCapableImportCandidate<EnableConfigurationBeanBindings>
 ```
 
 **Author:** Mercy
@@ -19,7 +19,7 @@ public class ConfigurationBeanBindingsRegister implements ImportBeanDefinitionRe
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -52,15 +52,6 @@ Add the following dependency to your `pom.xml`:
 ```java
 import io.microsphere.spring.beans.factory.annotation.ConfigurationBeanBindingsRegister;
 ```
-
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `registerBeanDefinitions` |  |
-| `setEnvironment` |  |
 
 ---
 

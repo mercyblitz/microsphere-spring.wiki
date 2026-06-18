@@ -22,7 +22,7 @@ It supports configuration options such as prefix resolution, bean naming strateg
 ### Declaration
 
 ```java
-public class ConfigurationBeanBindingRegistrar implements ImportBeanDefinitionRegistrar, EnvironmentAware,
+class ConfigurationBeanBindingRegistrar extends AnnotatedBeanCapableImportCandidate<EnableConfigurationBeanBinding>
 ```
 
 **Author:** Mercy
@@ -30,7 +30,7 @@ public class ConfigurationBeanBindingRegistrar implements ImportBeanDefinitionRe
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -101,10 +101,7 @@ import io.microsphere.spring.beans.factory.annotation.ConfigurationBeanBindingRe
 
 | Method | Description |
 |--------|-------------|
-| `registerBeanDefinitions` |  |
 | `registerConfigurationBeanDefinitions` |  |
-| `setEnvironment` |  |
-| `setBeanFactory` |  |
 
 ## See Also
 

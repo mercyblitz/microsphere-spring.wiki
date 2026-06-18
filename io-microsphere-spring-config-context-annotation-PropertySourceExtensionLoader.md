@@ -6,7 +6,7 @@
 
 ## Overview
 
-Abstract `ImportSelector` class to load the `PropertySource PropertySource`
+Abstract class to load the `PropertySource PropertySource`
 when the `Configuration configuration` annotated the Enable annotation that meta-annotates `PropertySourceExtension @PropertySourceExtension`
 
 ### Declaration
@@ -20,7 +20,7 @@ public abstract class PropertySourceExtensionLoader<A extends Annotation, EA ext
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -80,7 +80,6 @@ Add the `PropertySource` into `PropertySources` via `EA`
 
 - `PropertySourceExtension`
 - `PropertySourceExtensionAttributes`
-- `ImportSelector`
 
 ---
 

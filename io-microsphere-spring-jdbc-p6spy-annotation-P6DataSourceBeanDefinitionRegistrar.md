@@ -6,12 +6,13 @@
 
 ## Overview
 
-The `ImportBeanDefinitionRegistrar` class to register `BeanDefinition BeanDefinitions`
+The `EnableP6DataSource @EnableP6DataSource` `ImportBeanDefinitionRegistrar` class to
+register `BeanDefinition BeanDefinitions`.
 
 ### Declaration
 
 ```java
-class P6DataSourceBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar, BeanFactoryAware
+class P6DataSourceBeanDefinitionRegistrar extends AnnotatedBeanCapableImportCandidate<EnableP6DataSource>
 ```
 
 **Author:** Mercy
@@ -19,7 +20,7 @@ class P6DataSourceBeanDefinitionRegistrar implements ImportBeanDefinitionRegistr
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.26-SNAPSHOT`
+- **Current Project Version:** `0.2.27-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -53,14 +54,9 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.spring.jdbc.p6spy.annotation.P6DataSourceBeanDefinitionRegistrar;
 ```
 
-## API Reference
+## See Also
 
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `registerBeanDefinitions` |  |
-| `setBeanFactory` |  |
+- `EnableP6DataSource`
 
 ---
 
