@@ -6,7 +6,43 @@
 
 ## Overview
 
-`ApplicationContextInitializer` for Publishing Bean Event with the highest priority
+An `ApplicationContextInitializer` that registers processors to publish Spring bean lifecycle events
+during context initialization.
+
+
+
+This initializer executes with the highest priority to guarantee that bean event publishing capabilities
+are established before other components are processed. It automatically registers an
+`EventPublishingBeanBeforeProcessor` as a `org.springframework.beans.factory.config.BeanFactoryPostProcessor`.
+
+### Configuration Properties
+
+    - `microsphere.spring.event-publishing-bean.enabled` -
+        Whether to enable the EventPublishingBean* (default: `false`).
+
+
+### Example Usage
+#### 1. Configuration
+
+
+** application.properties (Spring Boot):**
+<pre>
+microsphere.spring.event-publishing-bean.enabled=true
+</pre>
+
+
+
+** spring.factories (Spring Boot):**
+<pre>`org.springframework.context.ApplicationContextInitializer=\
+io.microsphere.spring.context.event.EventPublishingBeanInitializer
+`</pre>
+
+#### 2. Programmatic
+<pre>`new SpringApplicationBuilder(MyApplication.class)
+ .initializers(new EventPublishingBeanInitializer())
+ .properties("microsphere.spring.event-publishing-bean.enabled=true")
+ .run(args);
+`</pre>
 
 ### Declaration
 
@@ -30,6 +66,24 @@ This component is tested and compatible with the following Java versions:
 | Java 17 | ✅ Compatible |
 | Java 21 | ✅ Compatible |
 | Java 25 | ✅ Compatible |
+
+## Examples
+
+### Example 1
+
+```java
+org.springframework.context.ApplicationContextInitializer=\
+io.microsphere.spring.context.event.EventPublishingBeanInitializer
+```
+
+### Example 2
+
+```java
+new SpringApplicationBuilder(MyApplication.class)
+ .initializers(new EventPublishingBeanInitializer())
+ .properties("microsphere.spring.event-publishing-bean.enabled=true")
+ .run(args);
+```
 
 ## Usage
 
