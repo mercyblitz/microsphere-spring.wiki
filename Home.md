@@ -108,6 +108,7 @@ Welcome to the **Microsphere Spring** wiki! This documentation is auto-generated
 
 **`io.microsphere.spring.config.env`**
 
+- 🔌 [EnvironmentEnabled](io-microsphere-spring-config-env-EnvironmentEnabled) - Interface - Since 1.0.0
 - 📦 [ImmutableMapPropertySource](io-microsphere-spring-config-env-ImmutableMapPropertySource) - Class - Since 1.0.0
 
 **`io.microsphere.spring.config.env.annotation`**
@@ -468,6 +469,7 @@ Welcome to the **Microsphere Spring** wiki! This documentation is auto-generated
 
 - 🏷️ [EnableWebFluxExtension](io-microsphere-spring-webflux-annotation-EnableWebFluxExtension) - Annotation - Since 1.0.0
 - 📦 [WebFluxExtensionBeanDefinitionRegistrar](io-microsphere-spring-webflux-annotation-WebFluxExtensionBeanDefinitionRegistrar) - Class - Since 1.0.0
+- 📦 [WebFluxExtensionInitializer](io-microsphere-spring-webflux-annotation-WebFluxExtensionInitializer) - Class - Since 1.0.0
 
 **`io.microsphere.spring.webflux.context.event`**
 
