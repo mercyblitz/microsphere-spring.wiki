@@ -59,7 +59,7 @@ public class WebEndpointMapping<E>
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.37-SNAPSHOT`
+- **Current Project Version:** `0.2.38-SNAPSHOT`
 
 ## Version Compatibility
 
