@@ -19,7 +19,7 @@ public class Jackson2WebEndpointMappingFactory extends AbstractWebEndpointMappin
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.38-SNAPSHOT`
+- **Current Project Version:** `0.2.39-SNAPSHOT`
 
 ## Version Compatibility
 
