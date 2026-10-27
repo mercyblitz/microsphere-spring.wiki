@@ -1,8 +1,8 @@
-# WebRequestPattensRule
+# WebRequestPatternsRule
 
 **Type:** `Class` | **Module:** `microsphere-spring-web` | **Package:** `io.microsphere.spring.web.rule` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-spring-web/src/main/java/io/microsphere/spring/web/rule/WebRequestPattensRule.java`](https://github.com/microsphere-projects/microsphere-spring/blob/main/microsphere-spring-web/src/main/java/io/microsphere/spring/web/rule/WebRequestPattensRule.java)
+> **Source:** [`microsphere-spring-web/src/main/java/io/microsphere/spring/web/rule/WebRequestPatternsRule.java`](https://github.com/microsphere-projects/microsphere-spring/blob/main/microsphere-spring-web/src/main/java/io/microsphere/spring/web/rule/WebRequestPatternsRule.java)
 
 ## Overview
 
@@ -22,7 +22,7 @@ In contrast to `PathPatternsRequestCondition` which uses parsed
 ### Declaration
 
 ```java
-public class WebRequestPattensRule extends AbstractWebRequestRule<String>
+public class WebRequestPatternsRule extends AbstractWebRequestRule<String>
 ```
 
 **Author:** Mercy
@@ -30,7 +30,7 @@ public class WebRequestPattensRule extends AbstractWebRequestRule<String>
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.39-SNAPSHOT`
+- **Current Project Version:** `0.2.40-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -61,7 +61,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.spring.web.rule.WebRequestPattensRule;
+import io.microsphere.spring.web.rule.WebRequestPatternsRule;
 ```
 
 ## API Reference
